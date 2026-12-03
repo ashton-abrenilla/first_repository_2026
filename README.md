@@ -1,2 +1,5 @@
 Added the gitignore file to the repository
-Something Else.
+
+got ssome changes
+created a new branch named dev
+
